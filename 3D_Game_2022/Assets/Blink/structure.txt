@@ -1,0 +1,152 @@
+Folder PATH listing
+Volume serial number is 00000071 E064:CFE4
+D:.
+|   Art.meta
+|   structure.txt
+|   
+\---Art
+    |   Animations.meta
+    |   Characters.meta
+    |   
+    +---Animations
+    |   |   Animations_Starter_Pack.meta
+    |   |   
+    |   \---Animations_Starter_Pack
+    |       |   Combat.meta
+    |       |   Gathering.meta
+    |       |   Movement.meta
+    |       |   
+    |       +---Combat
+    |       |       BlockingLoop.fbx
+    |       |       BlockingLoop.fbx.meta
+    |       |       BowShot.fbx
+    |       |       BowShot.fbx.meta
+    |       |       Buff.fbx
+    |       |       Buff.fbx.meta
+    |       |       CastingLoop.fbx
+    |       |       CastingLoop.fbx.meta
+    |       |       Death.fbx
+    |       |       Death.fbx.meta
+    |       |       GetHit.fbx
+    |       |       GetHit.fbx.meta
+    |       |       IdleCombat.fbx
+    |       |       IdleCombat.fbx.meta
+    |       |       MeleeAttack_OneHanded.fbx
+    |       |       MeleeAttack_OneHanded.fbx.meta
+    |       |       MeleeAttack_TwoHanded.fbx
+    |       |       MeleeAttack_TwoHanded.fbx.meta
+    |       |       PunchLeft.fbx
+    |       |       PunchLeft.fbx.meta
+    |       |       PunchRight.fbx
+    |       |       PunchRight.fbx.meta
+    |       |       SpellCast.fbx
+    |       |       SpellCast.fbx.meta
+    |       |       StunnedLoop.fbx
+    |       |       StunnedLoop.fbx.meta
+    |       |       
+    |       +---Gathering
+    |       |       Gathering.fbx
+    |       |       Gathering.fbx.meta
+    |       |       MiningLoop.fbx
+    |       |       MiningLoop.fbx.meta
+    |       |       
+    |       \---Movement
+    |               FallingLoop.fbx
+    |               FallingLoop.fbx.meta
+    |               Idle.fbx
+    |               Idle.fbx.meta
+    |               Jumps.fbx
+    |               Jumps.fbx.meta
+    |               JumpWhileRunning.fbx
+    |               JumpWhileRunning.fbx.meta
+    |               RollBackward.fbx
+    |               RollBackward.fbx.meta
+    |               RollForward.fbx
+    |               RollForward.fbx.meta
+    |               RollLeft.fbx
+    |               RollLeft.fbx.meta
+    |               RollRight.fbx
+    |               RollRight.fbx.meta
+    |               RunBackward.fbx
+    |               RunBackward.fbx.meta
+    |               RunBackwardLeft.fbx
+    |               RunBackwardLeft.fbx.meta
+    |               RunBackwardRight.fbx
+    |               RunBackwardRight.fbx.meta
+    |               RunForward.fbx
+    |               RunForward.fbx.meta
+    |               RunLeft.fbx
+    |               RunLeft.fbx.meta
+    |               RunRight.fbx
+    |               RunRight.fbx.meta
+    |               Sprint.fbx
+    |               Sprint.fbx.meta
+    |               StrafeLeft.fbx
+    |               StrafeLeft.fbx.meta
+    |               StrafeRight.fbx
+    |               StrafeRight.fbx.meta
+    |               
+    \---Characters
+        |   LowPoly.meta
+        |   
+        \---LowPoly
+            |   Demo_FREE_LowPolyCharacter.meta
+            |   Editor.meta
+            |   FREE_HumanLowPoly.meta
+            |   
+            +---Demo_FREE_LowPolyCharacter
+            |   |   DEMO_FREE_LowPolyHumans.meta
+            |   |   DEMO_FREE_LowPolyHumans.unity
+            |   |   DEMO_FREE_LowPolyHumans.unity.meta
+            |   |   LowPolyHumanAnimator.controller
+            |   |   LowPolyHumanAnimator.controller.meta
+            |   |   PPProfile.asset
+            |   |   PPProfile.asset.meta
+            |   |   
+            |   \---DEMO_FREE_LowPolyHumans
+            |           LightingData.asset
+            |           LightingData.asset.meta
+            |           
+            +---Editor
+            |       MaterialTilingOffset.cs
+            |       MaterialTilingOffset.cs.meta
+            |       
+            \---FREE_HumanLowPoly
+                |   Materials_Humans.meta
+                |   Meshes_Humans.meta
+                |   Prefabs_Humans.meta
+                |   Textures_Humans.meta
+                |   
+                +---Materials_Humans
+                |       Armor.mat
+                |       Armor.mat.meta
+                |       Body.mat
+                |       Body.mat.meta
+                |       Eyes.mat
+                |       Eyes.mat.meta
+                |       Hair.mat
+                |       Hair.mat.meta
+                |       Underwear.mat
+                |       Underwear.mat.meta
+                |       
+                +---Meshes_Humans
+                |   |   ArmorMeshes_Humans.meta
+                |   |   HumanMale_Character.fbx
+                |   |   HumanMale_Character.fbx.meta
+                |   |   
+                |   \---ArmorMeshes_Humans
+                |           PlateSet1_HumanMale.fbx
+                |           PlateSet1_HumanMale.fbx.meta
+                |           StarterArmor_HumanMale.fbx
+                |           StarterArmor_HumanMale.fbx.meta
+                |           
+                +---Prefabs_Humans
+                |       HumanMale_Character_FREE.prefab
+                |       HumanMale_Character_FREE.prefab.meta
+                |       
+                \---Textures_Humans
+                        LowPolyArmorTexture.png
+                        LowPolyArmorTexture.png.meta
+                        LowPolyCharacterTexture.png
+                        LowPolyCharacterTexture.png.meta
+                        
